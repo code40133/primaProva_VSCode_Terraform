@@ -1,0 +1,52 @@
+<mxfile host="Electron">
+  <diagram name="Pagina-1" id="HusNveY_FJ04rPI1nMJm">
+    <mxGraphModel dx="1323" dy="2018" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="p4MUrikfgtChoQhridEn-13" edge="1" parent="1" source="p4MUrikfgtChoQhridEn-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="p4MUrikfgtChoQhridEn-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p4MUrikfgtChoQhridEn-3" parent="1" style="ellipse;shape=cloud;whiteSpace=wrap;html=1;" value="Internet" vertex="1">
+          <mxGeometry height="80" width="120" x="545" y="-30" as="geometry" />
+        </mxCell>
+        <mxCell id="p4MUrikfgtChoQhridEn-14" edge="1" parent="1" source="p4MUrikfgtChoQhridEn-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="p4MUrikfgtChoQhridEn-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p4MUrikfgtChoQhridEn-4" parent="1" style="image;html=1;image=img/lib/clip_art/networking/Firewall_128x128.png" value="Firewall&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="80" x="565" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="p4MUrikfgtChoQhridEn-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="VNet" vertex="1">
+          <mxGeometry height="230" width="770" x="220" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="p4MUrikfgtChoQhridEn-19" edge="1" parent="1" source="p4MUrikfgtChoQhridEn-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="p4MUrikfgtChoQhridEn-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p4MUrikfgtChoQhridEn-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Subnet_database" vertex="1">
+          <mxGeometry height="60" width="120" x="860" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="p4MUrikfgtChoQhridEn-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Subnet_backend" vertex="1">
+          <mxGeometry height="60" width="120" x="545" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="p4MUrikfgtChoQhridEn-17" edge="1" parent="1" source="p4MUrikfgtChoQhridEn-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="p4MUrikfgtChoQhridEn-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p4MUrikfgtChoQhridEn-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Subnet_frontend" vertex="1">
+          <mxGeometry height="60" width="120" x="235" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="p4MUrikfgtChoQhridEn-9" parent="1" style="verticalLabelPosition=bottom;html=1;verticalAlign=top;align=center;strokeColor=none;fillColor=#00BEF2;shape=mxgraph.azure.computer;pointerEvents=1;" value="VM_database" vertex="1">
+          <mxGeometry height="45" width="50" x="895" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="p4MUrikfgtChoQhridEn-10" parent="1" style="verticalLabelPosition=bottom;html=1;verticalAlign=top;align=center;strokeColor=none;fillColor=#00BEF2;shape=mxgraph.azure.computer;pointerEvents=1;" value="VM_backend" vertex="1">
+          <mxGeometry height="45" width="50" x="580" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="p4MUrikfgtChoQhridEn-11" parent="1" style="verticalLabelPosition=bottom;html=1;verticalAlign=top;align=center;strokeColor=none;fillColor=#00BEF2;shape=mxgraph.azure.computer;pointerEvents=1;" value="VM_frontend" vertex="1">
+          <mxGeometry height="45" width="50" x="270" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="p4MUrikfgtChoQhridEn-16" edge="1" parent="1" source="p4MUrikfgtChoQhridEn-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="p4MUrikfgtChoQhridEn-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
